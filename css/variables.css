@@ -1,0 +1,51 @@
+/* ============================================
+   variables.css — Design Tokens & CSS Custom Properties
+   ============================================ */
+
+:root {
+  /* Colors */
+  --clr-bg:         #020810;
+  --clr-bg-2:       #040d1a;
+  --clr-surface:    #071224;
+  --clr-surface-2:  #0a1c38;
+  --clr-border:     rgba(0, 255, 170, 0.15);
+  --clr-border-hov: rgba(0, 255, 170, 0.5);
+
+  --clr-primary:    #00ffaa;
+  --clr-primary-dim:#00cc88;
+  --clr-accent:     #00d4ff;
+  --clr-accent-2:   #ff6b35;
+  --clr-warning:    #ffd700;
+  --clr-danger:     #ff4444;
+
+  --clr-text:       #e0f0ff;
+  --clr-text-dim:   #7a9fbf;
+  --clr-text-muted: #3a5a7a;
+
+  /* Glows */
+  --glow-primary:   0 0 20px rgba(0, 255, 170, 0.4);
+  --glow-accent:    0 0 20px rgba(0, 212, 255, 0.4);
+  --glow-strong:    0 0 40px rgba(0, 255, 170, 0.6), 0 0 80px rgba(0, 255, 170, 0.2);
+
+  /* Fonts */
+  --font-mono:      'Share Tech Mono', monospace;
+  --font-display:   'Orbitron', sans-serif;
+  --font-body:      'Rajdhani', sans-serif;
+
+  /* Spacing */
+  --space-xs:   0.5rem;
+  --space-sm:   1rem;
+  --space-md:   2rem;
+  --space-lg:   4rem;
+  --space-xl:   8rem;
+
+  /* Transitions */
+  --tr-fast:    0.15s ease;
+  --tr-med:     0.3s ease;
+  --tr-slow:    0.6s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Borders */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  16px;
+}

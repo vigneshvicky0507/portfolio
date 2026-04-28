@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vignesh — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-code">
+        <span class="loader-line">$ initializing portfolio.exe</span>
+        <span class="loader-line">$ loading modules...</span>
+        <span class="loader-line">$ compiling assets...</span>
+        <span class="loader-line loader-done">$ ready. launching ██████ 100%</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-name">VK</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" data-section="00">HOME</a></li>
+      <li><a href="#about" data-section="01">ABOUT</a></li>
+      <li><a href="#skills" data-section="02">SKILLS</a></li>
+      <li><a href="#projects" data-section="03">PROJECTS</a></li>
+      <li><a href="#contact" data-section="04">CONTACT</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>AVAILABLE FOR HIRE</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-glitch-bg"></div>
+      <div class="hero-content">
+        <div class="hero-tag">&lt; developer /&gt;</div>
+        <h1 class="hero-name" id="glitch-text" data-text="VIGNESH">VIGNESH</h1>
+        <div class="hero-title">
+          <span class="typed-text" id="typed"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-desc">
+          Building scalable, high-performance applications from database to deployment.
+          Turning complex problems into elegant digital solutions.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>VIEW WOVK</span>
+            <div class="btn-glow"></div>
+          </a>
+          <a href="#contact" class="btn btn-outline">CONTACT ME</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">YRS EXP</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="24">0</span><span class="stat-label">PROJECTS</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">CLIENTS</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="window-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file-name">portfolio.js</span>
+          </div>
+          <div class="code-content" id="code-display"></div>
+        </div>
+        <div class="floating-icons">
+          <div class="float-icon" style="--delay:0s;--x:10%;--y:20%">⚛️</div>
+          <div class="float-icon" style="--delay:0.5s;--x:80%;--y:10%">🐍</div>
+          <div class="float-icon" style="--delay:1s;--x:90%;--y:70%">🟩</div>
+          <div class="float-icon" style="--delay:1.5s;--x:5%;--y:75%">☁️</div>
+          <div class="float-icon" style="--delay:0.8s;--x:50%;--y:85%">🐳</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">ABOUT_ME<span class="blink">_</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-terminal">
+          <div class="terminal-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="terminal-title">vignesh@ubuntu:~$</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="cmd">$ whoami</span></p>
+            <p class="output">Vignesh — Frontend Developer</p>
+            <p><span class="cmd">$ cat about.txt</span></p>
+            <p class="output">Located in Tamil Nadu, India 🇮🇳</p>
+            <p class="output">Passionate about building robust, scalable</p>
+            <p class="output">web applications end-to-end.</p>
+            <p><span class="cmd">$ cat education.txt</span></p>
+            <p class="output">B.Tech Computer Science Engineering</p>
+            <p class="output">Anna University — 2021</p>
+            <p><span class="cmd">$ cat interests.txt</span></p>
+            <p class="output">Open Source Contributor | Cloud Architecture</p>
+            <p class="output">System Design | DevOps | AI/ML Integration</p>
+            <p><span class="cmd">█</span></p>
+          </div>
+        </div>
+        <div class="about-info">
+          <h3 class="about-heading">Hello, World! 👋</h3>
+          <p class="about-text">
+            I'm a <strong>Frontend Developer</strong> with 3+ years of experience crafting
+            high-performance web applications. I specialize in building everything from
+            pixel-perfect frontends to robust backend APIs and cloud infrastructure.
+          </p>
+          <p class="about-text">
+            My approach combines clean code architecture with a relentless focus on
+            performance, scalability, and developer experience. Whether it's a React
+            SPA, a Python microservice, or a Kubernetes deployment — I ship quality.
+          </p>
+          <div class="about-details">
+            <div class="detail-row"><span class="detail-key">NAME</span><span class="detail-val">Vignesh</span></div>
+            <div class="detail-row"><span class="detail-key">LOCATION</span><span class="detail-val">Salem, Tamil Nadu 🇮🇳</span></div>
+            <div class="detail-row"><span class="detail-key">ROLE</span><span class="detail-val">Frontend Developer</span></div>
+            <div class="detail-row"><span class="detail-key">EMAIL</span><span class="detail-val">vignesh@devmail.io</span></div>
+            <div class="detail-row"><span class="detail-key">STATUS</span><span class="detail-val"><span class="status-dot-sm"></span> Open to work</span></div>
+          </div>
+          <a href="#" class="btn btn-primary" style="margin-top:2rem">
+            <span>DOWNLOAD CV</span>
+            <div class="btn-glow"></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">TECH_STACK<span class="blink">_</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+      <div class="skills-bars">
+        <h3 class="skills-bars-title">// Proficiency Levels</h3>
+        <div class="bar-list" id="bar-list"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">PROJECTS<span class="blink">_</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">CONTACT<span class="blink">_</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 class="contact-heading">Let's Build Something Together</h3>
+          <p class="contact-text">
+            Have a project in mind? Want to collaborate or just geek out about tech?
+            I'm always open to new opportunities and interesting conversations.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:vignesh@devmail.io" class="contact-link">
+              <span class="link-icon">📧</span><span>vignesh@devmail.io</span>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="link-icon">💼</span><span>linkedin.com/in/vignesh-dev</span>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="link-icon">🐙</span><span>github.com/vignesh-dev</span>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="link-icon">🐦</span><span>@vignesh_dev</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label class="form-label">NAME</label>
+            <input type="text" class="form-input" placeholder="your_name" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">EMAIL</label>
+            <input type="email" class="form-input" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">MESSAGE</label>
+            <textarea class="form-input form-textarea" placeholder="// Write your message here..."></textarea>
+          </div>
+          <button type="button" class="btn btn-primary" onclick="handleSubmit()">
+            <span>SEND_MESSAGE()</span>
+            <div class="btn-glow"></div>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-copy">&lt; Built with ❤️ by Vignesh /&gt;</span>
+      <span class="footer-year">© 2026</span>
+    </div>
+  </footer>
+
+  <!-- THREE.JS for 3D bg -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/canvas3d.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/typed.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
